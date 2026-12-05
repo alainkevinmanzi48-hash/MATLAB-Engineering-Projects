@@ -5,7 +5,8 @@ A collection of MATLAB scripts, user-defined functions, and data visualization p
 ## 📂 Repository Contents
 
 | Script | Topic / Focus | Key MATLAB Techniques |
-| `labwork_kmanzi.m` | Numerical Data Analysis & Curve Fitting | Loops, logical indexing, 3D plotting in MATLAB |
+|---|---|---|
+| `lab8_kmanzi.m` | Numerical Data Analysis & Curve Fitting | Loops, logical indexing, 3D plotting in MATLAB |
 
 ## 📊 Sample Results & Visualizations
 
